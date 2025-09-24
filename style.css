@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    padding: 20px;
+}
+
+.div {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 15px 20px;
+    border: 1px solid #ccc;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #333;
+}
+
+#entrada {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#lista {
+    margin-top: 15px;
+    padding-left: 20px;
+    list-style-type: disc;
+
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #eee;
+    border-radius: 3px;
+}
+
+#lista li {
+    background-color: #eee;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.feito {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.btnRemover {
+    color: #d9534f;
+    cursor: pointer;
+    font-size: 13px;
+    margin-left: 10px;
+}
+
+p {
+    font-size: 14px;
+    color: #555;
+    margin-top: 12px;
+}
